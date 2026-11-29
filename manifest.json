@@ -16,7 +16,7 @@
     {
       "name": "media",
       "hosts": [
-     "api.zarz.moe",
+        "api.zarz.moe",
         "tidal.com",
         "www.qobuz.com",
         "api.deezer.com",
@@ -26,8 +26,7 @@
         "dl.musicdl.me",
         "*.dzcdn.net",
         "*.cloudfront.net"
-      ],
-      "why": "Cerca audio e metadati nei servizi esterni"
+      ]
     }
   ],
   "changelog": "Gateway principale, poi NetEase e altre fonti FLAC, infine JioSaavn AAC."
