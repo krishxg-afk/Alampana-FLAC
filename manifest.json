@@ -14,7 +14,7 @@
       "why": "Trova una sorgente audio per il brano selezionato"
     },
     {
-      "name": "network",
+      "name": "media",
       "hosts": [
      "api.zarz.moe",
         "tidal.com",
