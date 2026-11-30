@@ -70,7 +70,7 @@
         "MP3",
         "HIGH"
       ],
-      "download": "modules/sub.js",
+      "download": "https://raw.githubusercontent.com/krishxg-afk/Alampana-FLAC/refs/heads/main/modules/sub.js",
       "trusted": false,
       "featured": true,
       "lastUpdated": "2026-11-08",
@@ -97,7 +97,7 @@
         "NO LOGIN",
         "NO ACCOUNT"
       ],
-      "download": "modules/main.js",
+      "download": "https://raw.githubusercontent.com/krishxg-afk/Alampana-FLAC/refs/heads/main/modules/main.js",
       "trusted": false,
       "featured": true,
       "lastUpdated": "2026-11-23",
