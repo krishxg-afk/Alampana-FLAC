@@ -19,11 +19,11 @@
       "options": [
         {
           "value": "atmos",
-          "label": "Dolby Atmos / E-AC-3 JOC (quando disponível na fonte)"
+          "label": "Dolby Atmos / E-AC-3"
         },
         {
           "value": "hires",
-          "label": "Hi-Res Master (24-bit / 192 kHz quando disponível na fonte)"
+          "label": "Hi-Res Master (24-bit / 192 kHz)"
         },
         {
           "value": "lossless",
@@ -60,7 +60,7 @@
       "version": "2.5.0",
       "code": 10,
       "type": "MODULE",
-      "description": "[Verificado em 50 musicas: 47 FLAC, 3 MP3, 0 vazios, 0 erros] Credentialless commercial catalog with lossless FLAC via Anycast mirrors without login. Sample rate real é verificado por STREAMINFO; faixas 24-bit/192 kHz vêm do catálogo Archive.",
+      "description": "NETEase Allrounder Provider",
       "tags": [
         "NETEASE",
         "LOSSLESS",
@@ -70,7 +70,7 @@
         "MP3",
         "HIGH"
       ],
-      "download": "https://raw.githubusercontent.com/krishxg-afk/Alampana-FLAC/refs/heads/main/modules/sub.js",
+      "download": "sub.js",
       "trusted": false,
       "featured": true,
       "lastUpdated": "2026-11-08",
@@ -89,7 +89,7 @@
       "version": "2.5.0",
       "code": 10,
       "type": "MODULE",
-      "description": "[Verificado em 50 musicas: 19 FLAC, 0 MP3, 0 vazios, 25 erros] Credentialless commercial catalog with authentic 16-bit / 44.1 kHz Lossless FLAC streams via JOOX CDN.",
+      "description": "Commercial catalog with authentic 16-bit / 44.1 kHz Lossless FLAC streams via JOOX CDN.",
       "tags": [
         "JOOX",
         "LOSSLESS",
@@ -97,7 +97,7 @@
         "NO LOGIN",
         "NO ACCOUNT"
       ],
-      "download": "https://raw.githubusercontent.com/krishxg-afk/Alampana-FLAC/refs/heads/main/modules/main.js",
+      "download": "main.js",
       "trusted": false,
       "featured": true,
       "lastUpdated": "2026-11-23",
