@@ -1,33 +1,53 @@
 {
-  "id": "community.spotiflacbridge",
-  "name": "FLAC Bridge Multi",
-  "version": "2.4.0",
-  "versionCode": 13,
-  "apiVersion": 1,
-  "author": "Community adapter",
-  "description": "Audio di SolidSnake: gateway, JioSaavn, NetEase e altre fonti.",
-  "category": "playback",
-  "icon": "icon.png",
-  "actions": [
+  "id": "bitchord-gateway",
+  "name": "prodpwh addon [22h 54m]",
+  "version": "2.5.0",
+  "description": "[Session Active: 22h 54m left] high-fidelity BitChord streaming gateway",
+  "author": "Community",
+  "contributors": [],
+  "allowDownloads": 1,
+  "checkValidLossless": 0,
+  "settings": [
     {
-      "name": "audio.source",
-      "why": "Trova una sorgente audio per il brano selezionato"
-    },
-    {
-      "name": "media",
-      "hosts": [
-        "api.zarz.moe",
-        "tidal.com",
-        "www.qobuz.com",
-        "api.deezer.com",
-        "song.link",
-        "streaming-qobuz-std.akamaized.net",
-        "streaming.qobuz.com",
-        "dl.musicdl.me",
-        "*.dzcdn.net",
-        "*.cloudfront.net"
+      "key": "quality",
+      "type": "select",
+      "label": "Audio Quality",
+      "default": "atmos",
+      "options": [
+        {
+          "value": "atmos",
+          "label": "Dolby Atmos / E-AC-3 JOC (quando disponível na fonte)"
+        },
+        {
+          "value": "hires",
+          "label": "Hi-Res Master (24-bit / 192 kHz quando disponível na fonte)"
+        },
+        {
+          "value": "lossless",
+          "label": "CD Lossless (16-bit / 44.1 kHz FLAC)"
+        },
+        {
+          "value": "high",
+          "label": "High Fidelity (320 kbps MP3 / AAC)"
+        },
+        {
+          "value": "medium",
+          "label": "Standard (192 kbps MP3)"
+        },
+        {
+          "value": "low",
+          "label": "Data Saver (128 kbps Opus / MP3)"
+        }
       ]
     }
   ],
-  "changelog": "Gateway principale, poi NetEase e altre fonti FLAC, infine JioSaavn AAC."
+  "resources": [
+    "search",
+    "stream",
+    "isrc"
+  ],
+  "types": [
+    "music"
+  ],
+  "discordUserId": "1444640692805701642"
 }
