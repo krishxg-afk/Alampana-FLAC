@@ -70,7 +70,7 @@
         "MP3",
         "HIGH"
       ],
-      "download": "sub.js",
+      "download": "main.js",
       "trusted": false,
       "featured": true,
       "lastUpdated": "2026-11-08",
@@ -97,7 +97,7 @@
         "NO LOGIN",
         "NO ACCOUNT"
       ],
-      "download": "main.js",
+      "download": "sub.js",
       "trusted": false,
       "featured": true,
       "lastUpdated": "2026-11-23",
