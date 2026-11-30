@@ -1,8 +1,8 @@
 {
   "id": "bitchord-gateway",
-  "name": "prodpwh addon [22h 54m]",
+  "name": "OC Flac Addon",
   "version": "2.5.0",
-  "description": "[Session Active: 22h 54m left] high-fidelity BitChord streaming gateway",
+  "description": "Hi-Res FLAC Bitchcord Addon",
   "author": "Community",
   "contributors": [],
   "allowDownloads": 1,
